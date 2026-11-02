@@ -5,7 +5,7 @@ import { MODELS } from "./data";
 import { Reveal } from "./Reveal";
 
 export function ModelSelector() {
-  const [active, setActive] = useState(MODELS[0]);
+  const [active, setActive] = useState(MODELS[0]!);
   return (
     <section id="models" className="bg-background py-28 md:py-36">
       <div className="mx-auto max-w-7xl px-6 md:px-10">

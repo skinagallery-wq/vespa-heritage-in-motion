@@ -4,7 +4,7 @@ import { COLORS } from "./data";
 import { Reveal } from "./Reveal";
 
 export function ColorSelector() {
-  const [active, setActive] = useState(COLORS[0]);
+  const [active, setActive] = useState(COLORS[0]!);
   const idx = COLORS.findIndex((c) => c.id === active.id);
 
   return (
