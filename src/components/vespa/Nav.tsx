@@ -24,27 +24,27 @@ export function Nav() {
   return (
     <header
       className={`fixed inset-x-0 top-0 z-50 transition-all duration-500 ${
-        scrolled ? "bg-background/85 py-3 backdrop-blur-md shadow-soft" : "py-6"
+        scrolled ? "bg-background/85 py-3 text-foreground backdrop-blur-md shadow-soft" : "py-6 text-charcoal-foreground"
       }`}
     >
       <nav className="mx-auto flex max-w-7xl items-center justify-between px-6 md:px-10">
-        <a href="#top" className="font-display text-2xl italic tracking-tight text-foreground">
+        <a href="#top" className="font-display text-2xl italic tracking-tight">
           Vespa
         </a>
         <ul className="hidden gap-9 lg:flex">
           {LINKS.map((l) => (
             <li key={l.href}>
-              <a href={l.href} className="eyebrow group relative text-foreground/80 transition-colors hover:text-foreground">
+              <a href={l.href} className="eyebrow group relative opacity-80 transition-opacity hover:opacity-100">
                 {l.label}
                 <span className="absolute -bottom-1 left-0 h-px w-0 bg-accent transition-all duration-500 group-hover:w-full" />
               </a>
             </li>
           ))}
         </ul>
-        <a href="#cta" className="eyebrow hidden border border-foreground px-5 py-2.5 text-foreground transition-colors hover:bg-foreground hover:text-background lg:inline-block">
+        <a href="#cta" className="eyebrow hidden border border-current px-5 py-2.5 transition-colors hover:bg-accent hover:border-accent hover:text-accent-foreground lg:inline-block">
           Find a dealer
         </a>
-        <button aria-label="Open menu" className="text-foreground lg:hidden" onClick={() => setOpen(true)}>
+        <button aria-label="Open menu" className="lg:hidden" onClick={() => setOpen(true)}>
           <Menu className="h-6 w-6" />
         </button>
       </nav>
